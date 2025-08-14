@@ -1,0 +1,2 @@
+pythom-telegram-bot==20.7
+openai
